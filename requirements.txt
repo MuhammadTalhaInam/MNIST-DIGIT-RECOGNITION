@@ -3,3 +3,4 @@ tensorflow
 numpy
 pillow
 opencv-python-headless
+streamlit-drawable-canvas==0.9.3
